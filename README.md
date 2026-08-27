@@ -12,3 +12,8 @@ Version Control Systems using Git and GitHub.
 - Commit changes
 - Merge branches
 - Collaborate using GitHub
+
+## Git Workflow
+
+The project uses Git for version control and GitHub
+for remote collaboration.
