@@ -1,3 +1,6 @@
 Git is a distributed version control system.
 Git helps developers track changes.
 Git supports branching and merging.
+
+Git Bash 
+Git commands
